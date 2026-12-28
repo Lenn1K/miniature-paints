@@ -526,9 +526,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Reddish White",
-        "hex": "#FFF8D5",
-        "delta_e": 0.6
+        "name": "Wild Apple",
+        "hex": "#FEF9D7",
+        "delta_e": 0.76
       }
     },
     {
@@ -1030,9 +1030,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Moegi Green",
-        "hex": "#F19172",
-        "delta_e": 0.8
+        "name": "Indian Dance",
+        "hex": "#F49476",
+        "delta_e": 0.81
       }
     },
     {
@@ -2024,9 +2024,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Cantaloupe Slice",
-        "hex": "#FEB079",
-        "delta_e": 1.14
+        "name": "Apricot Orange",
+        "hex": "#FFB27F",
+        "delta_e": 0.93
       }
     },
     {
@@ -4404,9 +4404,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Red Onion",
-        "hex": "#473442",
-        "delta_e": 1.36
+        "name": "Voodoo",
+        "hex": "#443240",
+        "delta_e": 1.6
       }
     },
     {

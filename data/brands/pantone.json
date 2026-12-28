@@ -2387,9 +2387,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Plum Perfect",
-        "hex": "#AA1155",
-        "delta_e": 1.16
+        "name": "Shy Guy Red",
+        "hex": "#AA0055",
+        "delta_e": 1.42
       }
     },
     {
@@ -8561,9 +8561,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Velvet Mauve",
-        "hex": "#692B57",
-        "delta_e": 2.13
+        "name": "Plum Perfect",
+        "hex": "#5E2B4F",
+        "delta_e": 0.69
       }
     },
     {
@@ -13881,9 +13881,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Venetian Glass",
-        "hex": "#9CB08A",
-        "delta_e": 0.51
+        "name": "Sage Green",
+        "hex": "#9CAF88",
+        "delta_e": 0.0
       }
     },
     {
@@ -16093,9 +16093,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Velvet Mauve",
-        "hex": "#692B57",
-        "delta_e": 2.46
+        "name": "Plum Perfect",
+        "hex": "#5E2B4F",
+        "delta_e": 1.65
       }
     },
     {

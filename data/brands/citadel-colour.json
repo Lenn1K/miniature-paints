@@ -301,9 +301,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Hot Sand",
-        "hex": "#CCAA00",
-        "delta_e": 1.25
+        "name": "Catkin Yellow",
+        "hex": "#CCA800",
+        "delta_e": 1.49
       }
     },
     {
@@ -791,9 +791,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Royal Blush",
-        "hex": "#F26E54",
-        "delta_e": 1.48
+        "name": "Adventure Island Pink",
+        "hex": "#F87858",
+        "delta_e": 1.5
       }
     },
     {
@@ -6069,9 +6069,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Fresh Mint",
-        "hex": "#2A5443",
-        "delta_e": 1.86
+        "name": "Green Stain",
+        "hex": "#2B553E",
+        "delta_e": 1.95
       }
     },
     {
