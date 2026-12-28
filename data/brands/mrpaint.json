@@ -2724,9 +2724,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Sage Green Grey",
-        "hex": "#69796A",
-        "delta_e": 0.99
+        "name": "Susu Green",
+        "hex": "#6B7768",
+        "delta_e": 0.82
       }
     },
     {
@@ -4390,9 +4390,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Dusky Yellow",
-        "hex": "#FFFF05",
-        "delta_e": 0.2
+        "name": "Yellow",
+        "hex": "#FFFF00",
+        "delta_e": 0.21
       }
     },
     {
@@ -6476,9 +6476,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Quiet Pink",
-        "hex": "#DBA39A",
-        "delta_e": 1.06
+        "name": "Rose Tan",
+        "hex": "#D4A09A",
+        "delta_e": 0.88
       }
     },
     {

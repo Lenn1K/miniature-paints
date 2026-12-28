@@ -484,9 +484,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "New Amber",
-        "hex": "#6D3B24",
-        "delta_e": 1.63
+        "name": "Burnished Russet",
+        "hex": "#794029",
+        "delta_e": 1.75
       }
     },
     {
@@ -1170,9 +1170,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Dusky Yellow",
-        "hex": "#FFFF05",
-        "delta_e": 0.07
+        "name": "Duckie Yellow",
+        "hex": "#FFFF11",
+        "delta_e": 0.11
       }
     },
     {

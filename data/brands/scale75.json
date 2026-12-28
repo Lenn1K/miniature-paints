@@ -805,9 +805,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Dirty Brown",
-        "hex": "#B5651E",
-        "delta_e": 1.13
+        "name": "Light Brown",
+        "hex": "#B5651D",
+        "delta_e": 1.15
       }
     },
     {
@@ -1673,8 +1673,8 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Flat Yellow",
-        "hex": "#FFF005",
+        "name": "Yellow Rose",
+        "hex": "#FFF000",
         "delta_e": 0.21
       }
     },
@@ -4403,9 +4403,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Velvet Mauve",
-        "hex": "#692B57",
-        "delta_e": 1.96
+        "name": "Plum Perfect",
+        "hex": "#5E2B4F",
+        "delta_e": 1.24
       }
     },
     {

@@ -1744,9 +1744,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Fresh Mint",
-        "hex": "#2A5443",
-        "delta_e": 1.16
+        "name": "Highland Green",
+        "hex": "#305144",
+        "delta_e": 1.94
       }
     },
     {

@@ -638,9 +638,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Casual Khaki",
-        "hex": "#D3C5AF",
-        "delta_e": 0.9
+        "name": "Hourglass",
+        "hex": "#D8C8B0",
+        "delta_e": 0.61
       }
     },
     {
@@ -1520,9 +1520,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Red Onion",
-        "hex": "#473442",
-        "delta_e": 0.98
+        "name": "Vincotto",
+        "hex": "#483743",
+        "delta_e": 1.0
       }
     },
     {
@@ -3914,9 +3914,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Yellow Maize",
-        "hex": "#C0A85A",
-        "delta_e": 1.34
+        "name": "Dusky Yellow",
+        "hex": "#C2A84E",
+        "delta_e": 1.27
       }
     },
     {

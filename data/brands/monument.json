@@ -1688,9 +1688,9 @@
       "status": "active",
       "color_source": "miniaturepainterpro",
       "nearest_color_name": {
-        "name": "Irish Tea",
-        "hex": "#A38D86",
-        "delta_e": 0.91
+        "name": "Silver Rust",
+        "hex": "#A68D84",
+        "delta_e": 0.59
       }
     },
     {
